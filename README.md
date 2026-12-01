@@ -29,10 +29,10 @@
 
 ---
 
-## ⚡ Now — October 2026
+## ⚡ Now — December 2026
 
-- 💡 **Shipped [Lampline v0.1.0](https://github.com/C4rohan/lampline/releases/tag/v0.1.0)**, my self-hosted voice agent platform. Next up: one-command **Google Cloud** deployment and **Genesys Cloud AudioHook**, so contact centers can hand calls to self-hosted agents.
-- 🚗 **[ioniq6-pilot](https://github.com/C4rohan/ioniq6-pilot):** first real-car tests of sentry mode and steering-tune feedback.
+- 💡 **[Lampline v0.5](https://github.com/C4rohan/lampline/releases)**: conversation tests for phone agents, including Dialogflow CX and CX Agent Studio, with real calls graded by an AI caller. It runs from Claude Code, Cursor, Codex or CI. Next up: Google Cloud deployment and Genesys Cloud AudioHook.
+- 🚗 **[ioniq6-pilot](https://github.com/C4rohan/ioniq6-pilot):** real-car testing of the custom steering tune and sentry mode.
 - 🤝 **Open to** conversations about voice AI, contact-center automation and self-hosted LLM agents.
 
 ---
@@ -136,11 +136,11 @@ flowchart LR
 </a>
 
 ### 💡 [Lampline](https://github.com/C4rohan/lampline) — *flagship, open source*
-A **self-hosted voice agent platform**: import your **Dialogflow CX** and **CX Agent Studio** agents, then build, test and take calls on your own hardware — for about **$0.02–0.17 a call instead of $0.50**.
+**Test and run phone agents on your own machine.** Write conversation tests for any phone agent, including **Dialogflow CX** and **CX Agent Studio**, run them with `vk test` or in CI, and have real phone calls graded by an AI caller. Open source, and free to run with no API keys.
 
-- Drag-and-drop builder that mixes LLM steps and scripted pages, with a live test console
-- **20 model providers** (Claude, OpenAI, Gemini, Vertex, Bedrock, Ollama…) and phone/SIP via jambonz
-- Agents as code (YAML + Markdown) with the `vk` CLI · local-first, no telemetry · built on Pipecat
+- Tests are plain YAML: what the caller says, which steps the call must reach, and what the agent must or must never say
+- Skills for **Claude Code, Cursor and Codex**, so your coding agent can build an agent, run its tests and fix them
+- Runs fully on your own hardware: **20 model providers**, phone and SIP through jambonz, and imports your Dialogflow CX agents
 
 ![Stars](https://img.shields.io/github/stars/C4rohan/lampline?style=flat-square&color=F75C7E&labelColor=161b22)
 ![Release](https://img.shields.io/github/v/release/C4rohan/lampline?style=flat-square&color=7C3AED&labelColor=161b22)
