@@ -29,10 +29,10 @@
 
 ---
 
-## ⚡ Now — December 2026
+## ⚡ Now
 
 - 💡 **[Lampline v0.5](https://github.com/C4rohan/lampline/releases)**: conversation tests for phone agents, including Dialogflow CX and CX Agent Studio, with real calls graded by an AI caller. It runs from Claude Code, Cursor, Codex or CI. Next up: Google Cloud deployment and Genesys Cloud AudioHook.
-- 🚗 **[ioniq6-pilot](https://github.com/C4rohan/ioniq6-pilot):** real-car testing of the custom steering tune and sentry mode.
+- 🚗 **[ioniq6-pilot](https://github.com/C4rohan/ioniq6-pilot):** road-testing lane centering and a new steering controller.
 - 🤝 **Open to** conversations about voice AI, contact-center automation and self-hosted LLM agents.
 
 ---
@@ -49,6 +49,10 @@
 ![Dialogflow](https://img.shields.io/badge/Dialogflow-161b22?style=flat-square&logo=dialogflow&logoColor=FF9800)
 ![Kore.ai](https://img.shields.io/badge/Kore.ai-161b22?style=flat-square&logoColor=3360FF)
 ![OpenAI](https://img.shields.io/badge/OpenAI-161b22?style=flat-square&logo=openai&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-161b22?style=flat-square&logo=claude&logoColor=D97757)
+![Gemini](https://img.shields.io/badge/Gemini-161b22?style=flat-square&logo=googlegemini&logoColor=8E75B2)
+![Pipecat](https://img.shields.io/badge/Pipecat-161b22?style=flat-square&logo=pipecat&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-161b22?style=flat-square&logo=modelcontextprotocol&logoColor=white)
 ![Nuance Mix](https://img.shields.io/badge/Nuance%20Mix-161b22?style=flat-square)
 ![Amazon Lex](https://img.shields.io/badge/Amazon%20Lex-161b22?style=flat-square&logo=amazon-aws&logoColor=FF9900)
 ![Genesys](https://img.shields.io/badge/Genesys-161b22?style=flat-square&logo=genesys&logoColor=FF4F1F)
@@ -73,6 +77,8 @@
 ![Azure](https://img.shields.io/badge/Azure-161b22?style=flat-square&logo=microsoftazure&logoColor=0078D4)
 ![Power BI](https://img.shields.io/badge/Power%20BI-161b22?style=flat-square&logo=powerbi&logoColor=F2C811)
 ![Git](https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=F05032)
+![Docker](https://img.shields.io/badge/Docker-161b22?style=flat-square&logo=docker&logoColor=2496ED)
+![Twilio](https://img.shields.io/badge/Twilio-161b22?style=flat-square)
 ![Voximplant](https://img.shields.io/badge/Voximplant-161b22?style=flat-square)
 ![Telnyx](https://img.shields.io/badge/Telnyx-161b22?style=flat-square&logoColor=00C44F)
 
@@ -139,6 +145,7 @@ flowchart LR
 **Test and run phone agents on your own machine.** Write conversation tests for any phone agent, including **Dialogflow CX** and **CX Agent Studio**, run them with `vk test` or in CI, and have real phone calls graded by an AI caller. Open source, and free to run with no API keys.
 
 - Tests are plain YAML: what the caller says, which steps the call must reach, and what the agent must or must never say
+- `vk bench` compares models by tests passed, response time and cost per call; `vk diff` shows what changed in an agent; test files can run in parallel
 - Skills for **Claude Code, Cursor and Codex**, so your coding agent can build an agent, run its tests and fix them
 - Runs fully on your own hardware: **20 model providers**, phone and SIP through jambonz, and imports your Dialogflow CX agents
 
@@ -157,7 +164,7 @@ flowchart LR
 ### 🛣️ [ioniq6-pilot](https://github.com/C4rohan/ioniq6-pilot)
 ![Rebased on sunnypilot](https://img.shields.io/github/last-commit/C4rohan/ioniq6-pilot/ioniq6-tizi-custom?display_timestamp=committer&label=rebased%20on%20sunnypilot&style=flat-square&color=7C3AED&labelColor=161b22&logo=git&logoColor=white)
 
-Personal **openpilot** build for a Hyundai Ioniq 6 on a comma 3X — NNLC steering tune, reverse-camera view, sentry mode and a phone dashboard, auto-rebased onto each new sunnypilot release. `Python`
+Personal **openpilot** build for a Hyundai Ioniq 6 on a comma 3X — NNLC steering tune, reverse-camera view, sentry mode and a phone dashboard with drive stats and a curve log. Opt-in extras: lane centering, highway smoothing and a StarPilot-based steering controller. Auto-rebased onto new sunnypilot releases. `Python`
 
 ### 🤝 HealthAssist — *Production*
 Bilingual, cloud-native **Dialogflow CX virtual agent** on **Genesys CX** (us-central1/us-east1 redundancy) automating medical billing & records self-service. **Deflects 20–40% of calls, ~85% lower contact-center cost, 24/7 availability.**
