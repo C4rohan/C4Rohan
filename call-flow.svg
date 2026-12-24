@@ -1,0 +1,46 @@
+<svg width="964" height="466" viewBox="0 0 964 466" fill="none" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img">
+<title>How a call flows through a voice agent</title>
+<defs><linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#d63d62"/><stop offset="100%" stop-color="#7C3AED"/></linearGradient><marker id="h" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8b949e"/></marker><marker id="hp" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#F75C7E"/></marker></defs>
+<rect x="1" y="1" width="962" height="464" rx="20" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+<rect x="172" y="128" width="172" height="190" rx="16" fill="#0d1117" stroke="#7C3AED" stroke-opacity=".55" stroke-width="1.5"/>
+<text x="190" y="155" font-size="14" font-weight="600" fill="#a8b1bb" text-anchor="start">TELEPHONY</text>
+<rect x="384" y="24" width="556" height="322" rx="16" fill="#0d1117" stroke="#7C3AED" stroke-opacity=".55" stroke-width="1.5"/>
+<text x="402" y="51" font-size="14" font-weight="600" fill="#a8b1bb" text-anchor="start">AGENT RUNTIME  ·  Dialogflow CX or Lampline</text>
+<path d="M136 222H168" stroke="#8b949e" stroke-width="2" stroke-linejoin="round" marker-end="url(#h)" marker-start="url(#h)"/>
+<path d="M344 160H364V112H396" stroke="#8b949e" stroke-width="2" stroke-linejoin="round" marker-end="url(#h)"/>
+<path d="M400 268H348" stroke="#8b949e" stroke-width="2" stroke-linejoin="round" marker-end="url(#h)"/>
+<path d="M540 112H648V146" stroke="#8b949e" stroke-width="2" stroke-linejoin="round" marker-end="url(#h)"/>
+<path d="M716 186H738V112H756" stroke="#8b949e" stroke-width="2" stroke-linejoin="round" marker-end="url(#h)"/>
+<path d="M738 186V256H756" stroke="#8b949e" stroke-width="2" stroke-linejoin="round" marker-end="url(#h)"/>
+<path d="M916 112H928V322H470V300" stroke="#8b949e" stroke-width="2" stroke-linejoin="round" marker-end="url(#h)"/>
+<path d="M916 256H928" stroke="#8b949e" stroke-width="2" stroke-linejoin="round"/>
+<path d="M648 224V410H604" stroke="#F75C7E" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5" marker-end="url(#hp)"/>
+<path d="M826 350V374" stroke="#8b949e" stroke-width="2" stroke-linejoin="round" marker-end="url(#h)" marker-start="url(#h)"/>
+<rect x="24" y="194" width="110" height="56" rx="12" fill="#161b22" stroke="#3d444d" stroke-width="1.5"/>
+<text x="79.0" y="227.95" font-size="17" font-weight="600" fill="#e6edf3" text-anchor="middle">Caller</text>
+<rect x="186" y="166" width="144" height="50" rx="12" fill="#161b22" stroke="#3d444d" stroke-width="1.5"/>
+<text x="258.0" y="196.95" font-size="17" font-weight="600" fill="#e6edf3" text-anchor="middle">Genesys CX</text>
+<rect x="186" y="228" width="144" height="74" rx="12" fill="#161b22" stroke="#3d444d" stroke-width="1.5"/>
+<text x="258.0" y="262.0" font-size="17" font-weight="600" fill="#e6edf3" text-anchor="middle">Twilio · Telnyx</text>
+<text x="258.0" y="282.0" font-size="14" font-weight="400" fill="#a8b1bb" text-anchor="middle">SIP via jambonz</text>
+<rect x="400" y="84" width="140" height="56" rx="12" fill="#161b22" stroke="#3d444d" stroke-width="1.5"/>
+<text x="470.0" y="117.95" font-size="17" font-weight="600" fill="#e6edf3" text-anchor="middle">Speech-to-text</text>
+<rect x="400" y="240" width="140" height="56" rx="12" fill="#161b22" stroke="#3d444d" stroke-width="1.5"/>
+<text x="470.0" y="273.95" font-size="17" font-weight="600" fill="#e6edf3" text-anchor="middle">Text-to-speech</text>
+<rect x="580" y="150" width="136" height="72" rx="12" fill="url(#accent)" stroke="none" stroke-width="1.5"/>
+<text x="648.0" y="183.0" font-size="17" font-weight="600" fill="#e6edf3" text-anchor="middle">Router</text>
+<text x="648.0" y="203.0" font-size="14" font-weight="400" fill="#e6edf3" text-anchor="middle">flow or page</text>
+<rect x="760" y="76" width="156" height="72" rx="12" fill="#6d28d9" stroke="none" stroke-width="1.5"/>
+<text x="838.0" y="109.0" font-size="17" font-weight="600" fill="#e6edf3" text-anchor="middle">LLM step</text>
+<text x="838.0" y="129.0" font-size="14" font-weight="400" fill="#e6edf3" text-anchor="middle">Claude · Gemini · GPT</text>
+<rect x="760" y="220" width="156" height="72" rx="12" fill="#6d28d9" stroke="none" stroke-width="1.5"/>
+<text x="838.0" y="253.0" font-size="17" font-weight="600" fill="#e6edf3" text-anchor="middle">Scripted page</text>
+<text x="838.0" y="273.0" font-size="14" font-weight="400" fill="#e6edf3" text-anchor="middle">forms · rules</text>
+<rect x="400" y="378" width="200" height="64" rx="12" fill="#161b22" stroke="#3d444d" stroke-width="1.5"/>
+<text x="500.0" y="407.0" font-size="17" font-weight="600" fill="#e6edf3" text-anchor="middle">Live agent</text>
+<text x="500.0" y="427.0" font-size="14" font-weight="400" fill="#a8b1bb" text-anchor="middle">takes over the call</text>
+<rect x="692" y="378" width="248" height="64" rx="12" fill="#161b22" stroke="#3d444d" stroke-width="1.5"/>
+<text x="816.0" y="407.0" font-size="17" font-weight="600" fill="#e6edf3" text-anchor="middle">Webhooks &amp; MCP tools</text>
+<text x="816.0" y="427.0" font-size="14" font-weight="400" fill="#a8b1bb" text-anchor="middle">billing · records · CRM</text>
+<text x="658" y="368" font-size="14" font-weight="600" fill="#F98BA3" text-anchor="start">handoff</text>
+</svg>

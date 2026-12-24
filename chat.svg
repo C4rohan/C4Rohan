@@ -5,27 +5,28 @@
       <stop offset="100%" stop-color="#7C3AED"/>
     </linearGradient>
     <style>
-      .m1,.m2,.m3,.m4,.m5,.m6,.m7,.m8,.t1,.t2,.t3,.t4 { opacity: 0; }
-      .m1 { animation: a1 15s infinite; } .m2 { animation: a2 15s infinite; }
-      .m3 { animation: a3 15s infinite; } .m4 { animation: a4 15s infinite; }
-      .m5 { animation: a5 15s infinite; } .m6 { animation: a6 15s infinite; }
-      .m7 { animation: a7 15s infinite; } .m8 { animation: a8 15s infinite; }
-      .t1 { animation: t1 15s infinite; } .t2 { animation: t2 15s infinite; }
-      .t3 { animation: t3 15s infinite; } .t4 { animation: t4 15s infinite; }
+      .m3,.m4,.m5,.m6,.m7,.m8,.t2,.t3,.t4 { opacity: 0; }
+      .m3 { animation: a3 12s infinite; }
+      .m4 { animation: a4 12s infinite; }
+      .m5 { animation: a5 12s infinite; }
+      .m6 { animation: a6 12s infinite; }
+      .m7 { animation: a7 12s infinite; }
+      .m8 { animation: a8 12s infinite; }
+      .t2 { animation: t2 12s infinite; }
+      .t3 { animation: t3 12s infinite; }
+      .t4 { animation: t4 12s infinite; }
       .dot { animation: bounce 1.2s infinite ease-in-out; }
-      @keyframes a1 { 0%{opacity:0;transform:translateY(10px)} 3.3%{opacity:1;transform:translateY(0)} 97%{opacity:1} 100%{opacity:0} }
-      @keyframes a2 { 0%{opacity:0;transform:translateY(10px)} 17%{opacity:0;transform:translateY(10px)} 20%{opacity:1;transform:translateY(0)} 97%{opacity:1} 100%{opacity:0} }
-      @keyframes a3 { 0%{opacity:0;transform:translateY(10px)} 24%{opacity:0;transform:translateY(10px)} 26.7%{opacity:1;transform:translateY(0)} 97%{opacity:1} 100%{opacity:0} }
-      @keyframes a4 { 0%{opacity:0;transform:translateY(10px)} 40%{opacity:0;transform:translateY(10px)} 43.3%{opacity:1;transform:translateY(0)} 97%{opacity:1} 100%{opacity:0} }
-      @keyframes a5 { 0%{opacity:0;transform:translateY(10px)} 47%{opacity:0;transform:translateY(10px)} 50%{opacity:1;transform:translateY(0)} 97%{opacity:1} 100%{opacity:0} }
-      @keyframes a6 { 0%{opacity:0;transform:translateY(10px)} 64%{opacity:0;transform:translateY(10px)} 66.7%{opacity:1;transform:translateY(0)} 97%{opacity:1} 100%{opacity:0} }
-      @keyframes a7 { 0%{opacity:0;transform:translateY(10px)} 70%{opacity:0;transform:translateY(10px)} 73.3%{opacity:1;transform:translateY(0)} 97%{opacity:1} 100%{opacity:0} }
-      @keyframes a8 { 0%{opacity:0;transform:translateY(10px)} 82%{opacity:0;transform:translateY(10px)} 85.3%{opacity:1;transform:translateY(0)} 97%{opacity:1} 100%{opacity:0} }
-      @keyframes t1 { 0%,9%{opacity:0} 10%,19%{opacity:1} 20%,100%{opacity:0} }
-      @keyframes t2 { 0%,32%{opacity:0} 33.3%,42%{opacity:1} 43.3%,100%{opacity:0} }
-      @keyframes t3 { 0%,55%{opacity:0} 56.7%,65%{opacity:1} 66.7%,100%{opacity:0} }
-      @keyframes t4 { 0%,77%{opacity:0} 78.7%,84%{opacity:1} 85.3%,100%{opacity:0} }
+      @keyframes a3 { 0%,6%{opacity:0;transform:translateY(10px)} 8.5%,97%{opacity:1;transform:translateY(0)} 100%{opacity:0} }
+      @keyframes a4 { 0%,16%{opacity:0;transform:translateY(10px)} 18.5%,97%{opacity:1;transform:translateY(0)} 100%{opacity:0} }
+      @keyframes a5 { 0%,27%{opacity:0;transform:translateY(10px)} 29.5%,97%{opacity:1;transform:translateY(0)} 100%{opacity:0} }
+      @keyframes a6 { 0%,37%{opacity:0;transform:translateY(10px)} 39.5%,97%{opacity:1;transform:translateY(0)} 100%{opacity:0} }
+      @keyframes a7 { 0%,48%{opacity:0;transform:translateY(10px)} 50.5%,97%{opacity:1;transform:translateY(0)} 100%{opacity:0} }
+      @keyframes a8 { 0%,57%{opacity:0;transform:translateY(10px)} 59.5%,97%{opacity:1;transform:translateY(0)} 100%{opacity:0} }
+      @keyframes t2 { 0%,9%{opacity:0} 10%,16%{opacity:1} 17%,100%{opacity:0} }
+      @keyframes t3 { 0%,30%{opacity:0} 31%,37%{opacity:1} 38%,100%{opacity:0} }
+      @keyframes t4 { 0%,51%{opacity:0} 52%,57%{opacity:1} 58%,100%{opacity:0} }
       @keyframes bounce { 0%,80%,100%{transform:translateY(0);opacity:.4} 40%{transform:translateY(-4px);opacity:1} }
+      @media (prefers-reduced-motion: reduce) { .m3,.m4,.m5,.m6,.m7,.m8 { opacity: 1; animation: none; } .t2,.t3,.t4 { animation: none; } }
     </style>
   </defs>
 
@@ -44,14 +45,6 @@
   <g class="m1">
     <rect x="506" y="92" width="150" height="44" rx="18" fill="url(#accent)"/>
     <text x="640" y="120" font-size="15" fill="#ffffff" text-anchor="end">who are you?</text>
-  </g>
-
-  <!-- typing 1 -->
-  <g class="t1">
-    <rect x="24" y="150" width="74" height="40" rx="18" fill="#21262d"/>
-    <circle class="dot" cx="46" cy="170" r="5" fill="#8b949e"/>
-    <circle class="dot" cx="61" cy="170" r="5" fill="#8b949e" style="animation-delay:.2s"/>
-    <circle class="dot" cx="76" cy="170" r="5" fill="#8b949e" style="animation-delay:.4s"/>
   </g>
 
   <!-- B2 bot -->
